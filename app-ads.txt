@@ -1,0 +1,6 @@
+# Authorized sellers for Kaps N apps (hostname root — required by AdMob crawler).
+# AdMob looks at https://kalpeshn.github.io/app-ads.txt (not /project-name/app-ads.txt).
+# Block Havoc legal pages remain at https://kalpeshn.github.io/block-havoc-docs/
+ownerdomain=kalpeshn.github.io
+google.com, pub-3254995781531257, DIRECT, f08c47fec0942fa0
+unity.com, 13469974733998, DIRECT, 96cabb5fbdde37a7
